@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Amma's UGGU - Traditional Nutrition for Tiny Tummies</title>
+  <meta name="description" content="Inspired by grandmothers' recipes, Amma's UGGU Powder is a wholesome, 100% natural, and homemade baby food mix, crafted with love for babies aged 6+ months.">
+  <meta name="keywords" content="Ammas Uggu, Uggu powder, baby food, organic baby food, baby nutrition, traditional baby food, homemade baby food, ragi porridge, 6 months baby food">
+  <meta name="author" content="Amma's UGGU">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amma's UGGU - Traditional Nutrition for Tiny Tummies">
+  <meta property="og:description" content="Homemade style, 100% natural baby food powder inspired by grandmothers' traditional recipes. Perfect for babies 6+ months.">
+  <meta property="og:image" content="assets/uggu_package.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>🚚 Free shipping on orders above ₹499! Made fresh weekly with 100% organic grains.</p>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="header">
+    <div class="header-container">
+      <a href="#" class="logo-area">
+        <div class="logo-icon">🌾</div>
+        <div class="logo-text">
+          <span class="brand-title">Amma's</span>
+          <span class="brand-subtitle">UGGU POWDER</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#promise" class="nav-link">Our Promise</a></li>
+          <li><a href="#benefits" class="nav-link">Benefits</a></li>
+          <li><a href="#ingredients" class="nav-link">Ingredients</a></li>
+          <li><a href="#prepare" class="nav-link">How to Prepare</a></li>
+          <li><a href="#shop" class="nav-link btn-nav">Shop Now</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Floating Cart Trigger -->
+        <button class="cart-trigger-btn" id="cart-btn" aria-label="Open Shopping Cart">
+          <svg class="cart-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+      </div>
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <div class="hero-tag-wrapper">
+            <span class="hero-badge">🌱 Traditional Nutrition</span>
+            <span class="hero-badge badge-age">👶 6+ Months Suitable</span>
+          </div>
+          <h1 class="hero-title">Traditional Nutrition for <span class="highlight">Tiny Tummies</span></h1>
+          <p class="hero-subtitle">
+            Inspired by grandmothers' recipes, Amma's UGGU is carefully crafted with premium sprouted grains and pulses to support your baby's healthy start. 100% natural, homemade love in every spoonful.
+          </p>
+          <div class="hero-features">
+            <div class="hero-feature-item">
+              <span class="check-icon">✓</span> No Added Sugar
+            </div>
+            <div class="hero-feature-item">
+              <span class="check-icon">✓</span> Zero Preservatives
+            </div>
+            <div class="hero-feature-item">
+              <span class="check-icon">✓</span> 100% Natural Grains
+            </div>
+            <div class="hero-feature-item">
+              <span class="check-icon">✓</span> Homemade Style
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-primary">Order Fresh Pack</a>
+            <a href="#promise" class="btn btn-secondary">Discover Our Story</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="pouch-display animate-float">
+            <img src="assets/uggu_package.png" alt="Amma's UGGU Powder Front Packaging" class="pouch-img">
+            <div class="floating-badge badge-organic">
+              <span class="badge-text">100%</span>
+              <span class="badge-sub">Natural</span>
+            </div>
+            <div class="floating-badge badge-love">
+              <span class="badge-text">Made With</span>
+              <span class="badge-sub">Grandma's Love</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wave-separator">
+        <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,32L120,42.7C240,53,480,75,720,74.7C960,75,1200,53,1320,42.7L1440,32L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z" fill="#F6F3EC"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Our Promise Section -->
+    <section id="promise" class="promise-section">
+      <div class="section-container promise-container">
+        <div class="promise-image">
+          <div class="image-stack">
+            <img src="assets/uggu_bowl.png" alt="Prepared bowl of Uggu porridge with spoon" class="bowl-img">
+            <div class="stamp-badge">
+              <svg viewBox="0 0 100 100" class="circular-text">
+                <path d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" id="circle-path" fill="none"/>
+                <text><textPath href="#circle-path">FROM OUR HOME TO YOURS • WITH LOVE •</textPath></text>
+              </svg>
+              <span class="stamp-heart">♥</span>
+            </div>
+          </div>
+        </div>
+        <div class="promise-content">
+          <span class="section-subtitle">Our Promise</span>
+          <h2 class="section-title">Wholesome Starter for Your Little Explorer</h2>
+          <p class="promise-text">
+            Every baby deserves a healthy, natural start. Inspired by our grandmothers' traditional recipes, we carefully select quality grains, wash them thoroughly, sprout them to unlock maximum nutrition, sun-dry, slow-roast, and grind them into a fine, easy-to-digest powder. 
+          </p>
+          <p class="promise-text font-italic">
+            We prepare Amma's UGGU in micro-batches with the same love, care, and hygiene as we would for our own children. No chemicals, no coloring, no artificial flavorings—just pure, clean food.
+          </p>
+          
+          <div class="quote-card">
+            <span class="quote-icon">“</span>
+            <blockquote>
+              Tiny hands today, big dreams tomorrow. Every spoonful of nutrition is a step toward a brighter future.
+            </blockquote>
+            <cite>— Amma's UGGU family</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Benefits Section -->
+    <section id="benefits" class="benefits-section">
+      <div class="section-container">
+        <div class="text-center-wrapper">
+          <span class="section-subtitle">Why Parents Love Us</span>
+          <h2 class="section-title">Designed for Growing Babies</h2>
+          <p class="section-desc">
+            We match nature's finest ingredients with traditional processing to ensure your baby gets optimal, clean nutrition in every meal.
+          </p>
+        </div>
+        
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <!-- Wholesome Nutrition Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>Wholesome Nutrition</h3>
+            <p>Naturally rich in essential vitamins, calcium, iron, and fiber from a balanced blend of traditional grains and pulses.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <!-- Easy to Digest Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3>Easy to Digest</h3>
+            <p>Our traditional sprouting and roasting process breaks down complex starches, making it gentle on tiny, developing tummies.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <!-- Supports Healthy Growth Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 20V10M12 20V4M6 20v-6"/>
+              </svg>
+            </div>
+            <h3>Supports Healthy Growth</h3>
+            <p>Packed with clean, natural proteins and carbohydrates that fuel healthy weight gain, brain activity, and muscle development.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <!-- Boosts Immunity Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Boosts Immunity</h3>
+            <p>Sprouting increases bio-available minerals and vitamin C, helping strengthen your little one's natural defenses.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <!-- Made with Love Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3>Homemade Style</h3>
+            <p>Prepared in an ultra-clean home kitchen environment with meticulous hygiene standards. Exactly like a mother would make.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients Showcase -->
+    <section id="ingredients" class="ingredients-section">
+      <div class="section-container">
+        <div class="text-center-wrapper">
+          <span class="section-subtitle">What's Inside</span>
+          <h2 class="section-title">Carefully Selected Traditional Grains</h2>
+          <p class="section-desc">
+            We use only the highest quality organic ingredients. Click on any ingredient below to discover its nutritional benefits for your baby.
+          </p>
+        </div>
+
+        <div class="ingredients-explorer">
+          <div class="ingredients-grid-list">
+            <!-- Ragi -->
+            <button class="ingredient-node active" data-ingredient="ragi" id="ing-ragi">
+              <span class="ing-emoji">🌾</span>
+              <span class="ing-name">Sprouted Ragi (Finger Millet)</span>
+            </button>
+            <!-- Green Gram -->
+            <button class="ingredient-node" data-ingredient="greengram" id="ing-greengram">
+              <span class="ing-emoji">🟢</span>
+              <span class="ing-name">Sprouted Moong (Green Gram)</span>
+            </button>
+            <!-- Brown Rice -->
+            <button class="ingredient-node" data-ingredient="rice" id="ing-rice">
+              <span class="ing-emoji">🍚</span>
+              <span class="ing-name">Sprouted Brown Rice</span>
+            </button>
+            <!-- Almonds -->
+            <button class="ingredient-node" data-ingredient="almonds" id="ing-almonds">
+              <span class="ing-emoji">🥜</span>
+              <span class="ing-name">Roasted Almonds</span>
+            </button>
+            <!-- Cardamom -->
+            <button class="ingredient-node" data-ingredient="cardamom" id="ing-cardamom">
+              <span class="ing-emoji">🌱</span>
+              <span class="ing-name">Cardamom Pods</span>
+            </button>
+          </div>
+          
+          <div class="ingredient-detail-panel" id="ingredient-detail">
+            <div class="detail-header">
+              <span class="detail-emoji" id="detail-emoji">🌾</span>
+              <div>
+                <h3 class="detail-name" id="detail-name">Sprouted Ragi (Finger Millet)</h3>
+                <span class="detail-tag" id="detail-tag">Superfood base</span>
+              </div>
+            </div>
+            <div class="detail-body">
+              <p id="detail-desc">
+                Ragi is an exceptional source of natural calcium (crucial for bone growth) and iron. Sprouting it multiplies its vitamin C content, which dramatically improves iron absorption.
+              </p>
+              <div class="nutrient-tags">
+                <span class="n-tag">Calcium rich</span>
+                <span class="n-tag">Iron loaded</span>
+                <span class="n-tag">High Dietary Fiber</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Prepare Section (Stepper) -->
+    <section id="prepare" class="prepare-section">
+      <div class="section-container">
+        <div class="text-center-wrapper">
+          <span class="section-subtitle">Easy Cooking Guide</span>
+          <h2 class="section-title">How to Prepare</h2>
+          <p class="section-desc">Cooking fresh, hot, and highly nutritious food for your baby takes less than 10 minutes.</p>
+        </div>
+
+        <div class="stepper-container">
+          <div class="stepper-nav" id="stepper-nav">
+            <button class="step-dot active" data-step="1" aria-label="Step 1">1</button>
+            <button class="step-dot" data-step="2" aria-label="Step 2">2</button>
+            <button class="step-dot" data-step="3" aria-label="Step 3">3</button>
+            <button class="step-dot" data-step="4" aria-label="Step 4">4</button>
+            <button class="step-dot" data-step="5" aria-label="Step 5">5</button>
+            <button class="step-dot" data-step="6" aria-label="Step 6">6</button>
+          </div>
+          
+          <div class="stepper-content-wrapper">
+            <div class="step-card active" data-step="1" id="step-1">
+              <div class="step-visual">🥣</div>
+              <div class="step-info">
+                <h3>Step 1: Scoop</h3>
+                <p>Take 2 tablespoons of Amma's UGGU Powder in a clean cooking pan.</p>
+              </div>
+            </div>
+
+            <div class="step-card" data-step="2" id="step-2">
+              <div class="step-visual">💧</div>
+              <div class="step-info">
+                <h3>Step 2: Add Water</h3>
+                <p>Add 1 cup of filtered water or warm milk to the pan.</p>
+              </div>
+            </div>
+
+            <div class="step-card" data-step="3" id="step-3">
+              <div class="step-visual">🥄</div>
+              <div class="step-info">
+                <h3>Step 3: Stir</h3>
+                <p>Stir continuously with a clean spoon to dissolve lumps completely before heating.</p>
+              </div>
+            </div>
+
+            <div class="step-card" data-step="4" id="step-4">
+              <div class="step-visual">🔥</div>
+              <div class="step-info">
+                <h3>Step 4: Cook</h3>
+                <p>Place the pan on low flame and cook for 5 to 7 minutes, stirring constantly until it thickens.</p>
+              </div>
+            </div>
+
+            <div class="step-card" data-step="5" id="step-5">
+              <div class="step-visual">🌡️</div>
+              <div class="step-info">
+                <h3>Step 5: Cool</h3>
+                <p>Turn off the flame and let the porridge cool down to a lukewarm temperature.</p>
+              </div>
+            </div>
+
+            <div class="step-card" data-step="6" id="step-6">
+              <div class="step-visual">👶</div>
+              <div class="step-info">
+                <h3>Step 6: Serve</h3>
+                <p>Serve fresh and nutritious porridge to your baby. Always feed within 30 minutes of cooking!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="stepper-controls">
+            <button class="btn btn-secondary btn-sm" id="prev-step" disabled>Previous</button>
+            <button class="btn btn-primary btn-sm" id="next-step">Next Step</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop / Purchase Section -->
+    <section id="shop" class="shop-section">
+      <div class="section-container">
+        <div class="shop-grid">
+          <div class="shop-gallery">
+            <div class="main-product-image">
+              <img src="assets/uggu_package.png" alt="Amma's UGGU Powder 500g pouch" id="product-zoom-img">
+            </div>
+          </div>
+          
+          <div class="shop-details" id="product-purchase-card">
+            <span class="product-tag">🌟 Best Seller</span>
+            <h2 class="product-title">Amma's UGGU Powder</h2>
+            <p class="product-sub">Traditional Sprouted Multigrain Baby Cereal</p>
+            
+            <div class="product-rating">
+              <span class="stars">⭐⭐⭐⭐⭐</span>
+              <span class="rating-text">(142 verified parent reviews)</span>
+            </div>
+            
+            <p class="product-description">
+              Our signature blend made from sprouted grains (ragi, brown rice, green gram) roasted gently to retain absolute goodness. Wholesome, clean, and ready to nurture your child.
+            </p>
+            
+            <!-- Size Selector -->
+            <div class="option-group">
+              <label class="option-label">Select Pack Size:</label>
+              <div class="size-options">
+                <button class="size-btn" data-price="249" data-size="250g" id="size-250">250g</button>
+                <button class="size-btn active" data-price="449" data-size="500g" id="size-500">500g</button>
+                <button class="size-btn" data-price="799" data-size="1kg" id="size-1000">1kg</button>
+              </div>
+            </div>
+
+            <!-- Pricing and Quantity -->
+            <div class="price-qty-row">
+              <div class="price-display">
+                <span class="current-price" id="display-price">₹449</span>
+                <span class="original-price" id="display-original-price">₹499</span>
+                <span class="discount-badge" id="display-discount">10% OFF</span>
+              </div>
+              
+              <div class="qty-selector">
+                <button class="qty-btn" id="qty-minus" aria-label="Decrease Quantity">-</button>
+                <span class="qty-number" id="qty-val">1</span>
+                <button class="qty-btn" id="qty-plus" aria-label="Increase Quantity">+</button>
+              </div>
+            </div>
+
+            <!-- Action button -->
+            <button class="btn btn-primary btn-block btn-lg" id="add-to-cart-action">
+              <span>Add to Cart</span>
+              <span class="divider">|</span>
+              <span id="btn-total-price">₹449</span>
+            </button>
+
+            <!-- Trust features -->
+            <div class="trust-list">
+              <div class="trust-item">
+                <span class="trust-icon">📦</span>
+                <span>Hygienically Packed</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-icon">🕒</span>
+                <span>Sprouted &amp; Freshly Made</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-icon">🛡️</span>
+                <span>No Additives or Preservatives</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Storage Instructions Section -->
+    <section class="storage-faq-section">
+      <div class="section-container storage-faq-container">
+        <!-- Storage Panel -->
+        <div class="storage-panel">
+          <h3 class="panel-heading">Storage Instructions</h3>
+          <ul class="storage-list">
+            <li>
+              <span class="s-icon">❄️</span>
+              <div class="s-text">
+                <strong>Cool &amp; Dry Place</strong>
+                <p>Store in a cool, dry place away from direct sunlight.</p>
+              </div>
+            </li>
+            <li>
+              <span class="s-icon">🥄</span>
+              <div class="s-text">
+                <strong>Use Dry Spoon Only</strong>
+                <p>Always use a clean, completely dry spoon to scoop the powder.</p>
+              </div>
+            </li>
+            <li>
+              <span class="s-icon">🔒</span>
+              <div class="s-text">
+                <strong>Seal Immediately</strong>
+                <p>Zip lock the package immediately or transfer it to an airtight glass container after opening.</p>
+              </div>
+            </li>
+            <li>
+              <span class="s-icon">📅</span>
+              <div class="s-text">
+                <strong>Use Within 30 Days</strong>
+                <p>For maximum freshness and flavor, consume within 30 days of opening.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Parent FAQ Panel -->
+        <div class="faq-panel">
+          <h3 class="panel-heading">Frequently Asked Questions</h3>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-header" id="faq-1">
+                <span>Can I start giving this to a 5-month-old baby?</span>
+                <span class="arrow">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>We recommend starting Amma's UGGU from 6 months onwards, when the baby's digestive tract is ready to process solid grains. Always consult your pediatrician before introducing solids.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" id="faq-2">
+                <span>Is it sprouted? Why does sprouting matter?</span>
+                <span class="arrow">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>Yes, our Ragi, Green Gram, and Brown Rice are sprouted. Sprouting breaks down phytates (which block mineral absorption) and makes nutrients like iron and calcium highly bio-available and easy to digest.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" id="faq-3">
+                <span>Do you add any sugar, salt, or honey?</span>
+                <span class="arrow">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>Absolutely not. We do not add any sugar, salt, milk solids, honey, or preservatives. The mild sweet flavor comes naturally from sprouted ragi, rice, and roasted green gram.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thank you Parents message card -->
+    <section class="thank-parents-section">
+      <div class="section-container">
+        <div class="thank-parents-card">
+          <div class="thank-parents-badge">Thank You Parents ♥</div>
+          <h2>Thank you for trusting us with your child's nutrition.</h2>
+          <p>
+            We are deeply honored to be a small part of your baby's healthy journey. We promise to never compromise on hygiene, quality, and love in everything we prepare.
+          </p>
+          <div class="signature">From our home to yours, with love</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sliding Cart Drawer -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-content">
+      <div class="cart-header">
+        <h2>Your Shopping Cart</h2>
+        <button class="close-cart" id="close-cart-btn" aria-label="Close Shopping Cart">×</button>
+      </div>
+      
+      <!-- Cart Items -->
+      <div class="cart-items-wrapper" id="cart-items-container">
+        <!-- Dynamically filled by JS -->
+        <div class="empty-cart-msg">
+          <p>🍳 Your cart is currently empty.</p>
+          <a href="#shop" class="btn btn-secondary btn-sm close-drawer-link">Start Shopping</a>
+        </div>
+      </div>
+      
+      <!-- Cart Footer -->
+      <div class="cart-footer" id="cart-footer-div">
+        <div class="subtotal-row">
+          <span>Subtotal</span>
+          <span class="subtotal-amount" id="cart-subtotal">₹0</span>
+        </div>
+        <div class="shipping-info">
+          <span id="shipping-status">Shipping: ₹40</span>
+          <span class="progress-bar-container">
+            <span class="progress-bar-fill" id="shipping-progress" style="width: 0%"></span>
+          </span>
+          <p class="free-ship-note" id="free-ship-msg">Add ₹499 more for FREE shipping!</p>
+        </div>
+        <button class="btn btn-primary btn-block btn-lg" id="checkout-trigger-btn" disabled>Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="checkout-modal" id="checkout-modal">
+    <div class="modal-overlay" id="checkout-overlay"></div>
+    <div class="modal-content">
+      <button class="close-modal" id="close-modal-btn" aria-label="Close Checkout Modal">×</button>
+      
+      <!-- Checkout Form -->
+      <div class="checkout-flow-step" id="checkout-form-step">
+        <h2>Complete Your Order</h2>
+        <p class="form-intro">You're just one step away from fresh, traditional nutrition for your little one.</p>
+        
+        <form id="order-form">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="bill-name">Full Name *</label>
+              <input type="text" id="bill-name" required placeholder="Aarav Sharma">
+            </div>
+            <div class="form-group">
+              <label for="bill-phone">Phone Number *</label>
+              <input type="tel" id="bill-phone" required placeholder="9876543210" pattern="[0-9]{10}">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="bill-email">Email Address *</label>
+            <input type="email" id="bill-email" required placeholder="parent@example.com">
+          </div>
+          
+          <div class="form-group">
+            <label for="bill-address">Delivery Address *</label>
+            <textarea id="bill-address" required placeholder="Flat No., Building, Street Name, Area..." rows="3"></textarea>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="bill-city">City *</label>
+              <input type="text" id="bill-city" required placeholder="Mumbai">
+            </div>
+            <div class="form-group">
+              <label for="bill-pincode">PIN Code *</label>
+              <input type="text" id="bill-pincode" required placeholder="400001" pattern="[0-9]{6}">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Payment Method *</label>
+            <div class="payment-methods">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="cod" checked>
+                <span class="payment-card">
+                  <strong>Cash on Delivery (COD)</strong>
+                  <span>Pay with cash or UPI at delivery.</span>
+                </span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="upi">
+                <span class="payment-card">
+                  <strong>UPI / Credit Card (Simulation)</strong>
+                  <span>Securely pay online now.</span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="order-summary-box">
+            <div class="summary-line">
+              <span>Items Total</span>
+              <span id="summary-items-total">₹0</span>
+            </div>
+            <div class="summary-line">
+              <span>Delivery Charges</span>
+              <span id="summary-delivery">₹0</span>
+            </div>
+            <div class="summary-line grand-total">
+              <span>Grand Total</span>
+              <span id="summary-grand-total">₹0</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="submit-order-btn">Place Order (₹0)</button>
+        </form>
+      </div>
+
+      <!-- Success Screen -->
+      <div class="checkout-flow-step hidden" id="checkout-success-step">
+        <div class="success-icon">🎉</div>
+        <h2>Order Placed Successfully!</h2>
+        <p class="success-message">
+          Thank you for choosing Amma's UGGU. We are preparing your order fresh and will ship it within 24 hours.
+        </p>
+        <div class="order-details-card">
+          <p><strong>Order ID:</strong> <span id="success-order-id">UG-9874102</span></p>
+          <p><strong>Deliver to:</strong> <span id="success-deliver-name">Aarav Sharma</span></p>
+          <p><strong>Estimated Delivery:</strong> <span id="success-delivery-date">In 3-5 Business Days</span></p>
+        </div>
+        <button class="btn btn-primary" id="success-close-btn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="section-container footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo-area">
+          <div class="logo-icon">🌾</div>
+          <div class="logo-text">
+            <span class="brand-title">Amma's</span>
+            <span class="brand-subtitle">UGGU POWDER</span>
+          </div>
+        </a>
+        <p class="footer-tagline">
+          Wholesome nutrition made with traditional recipes, sprouted grains, and absolute love. Building strong foundations for a healthier tomorrow.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Follow us on Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>@ammas_uggu</span>
+          </a>
+          <a href="#" aria-label="Like us on Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+            <span>Amma's Uggu Powder</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Navigation</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#promise">Our Promise</a></li>
+          <li><a href="#benefits">Key Benefits</a></li>
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#prepare">Preparation Guide</a></li>
+          <li><a href="#shop">Shop Product</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Join the Amma's Family</h3>
+        <p>Subscribe to receive baby care tips, recipes, and exclusive offers on micro-batches.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email" required aria-label="Email for Newsletter">
+          <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="section-container bottom-container">
+        <p>&copy; 2026 Amma's UGGU Powder. All rights reserved. Crafted with care for tiny tummies.</p>
+        <div class="bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
